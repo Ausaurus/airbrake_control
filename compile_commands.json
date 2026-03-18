@@ -1,0 +1,1064 @@
+[
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/AudioStream.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/AudioStream.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/AudioStream.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/AudioStream.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/CrashReport.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/CrashReport.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/CrashReport.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/CrashReport.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/DMAChannel.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/DMAChannel.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/DMAChannel.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/DMAChannel.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/EventResponder.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/EventResponder.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/EventResponder.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/EventResponder.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial1.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial1.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial1.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial1.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial2.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial2.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial2.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial2.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial3.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial3.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial3.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial3.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial4.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial4.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial4.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial4.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial5.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial5.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial5.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial5.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial6.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial6.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial6.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial6.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial7.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial7.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial7.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial7.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/HardwareSerial8.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial8.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/HardwareSerial8.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/HardwareSerial8.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/IPAddress.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/IPAddress.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/IPAddress.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/IPAddress.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/IntervalTimer.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/IntervalTimer.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/IntervalTimer.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/IntervalTimer.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/Print.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Print.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Print.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/Print.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/Stream.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Stream.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Stream.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/Stream.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/Time.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Time.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Time.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/Time.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/Tone.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Tone.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/Tone.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/Tone.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/WMath.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/WMath.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/WMath.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/WMath.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/WString.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/WString.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/WString.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/WString.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/analog.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/analog.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/analog.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/analog.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/bootdata.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/bootdata.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/bootdata.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/bootdata.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/clockspeed.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/clockspeed.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/clockspeed.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/clockspeed.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/debugprintf.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/debugprintf.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/debugprintf.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/debugprintf.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/delay.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/delay.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/delay.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/delay.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/digital.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/digital.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/digital.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/digital.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/eeprom.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/eeprom.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/eeprom.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/eeprom.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/extmem.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/extmem.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/extmem.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/extmem.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/fuse.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/fuse.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/fuse.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/fuse.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/interrupt.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/interrupt.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/interrupt.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/interrupt.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/keylayouts.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/keylayouts.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/keylayouts.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/keylayouts.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/libc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/libc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/libc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/libc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/main.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/main.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/main.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/main.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -mthumb -mcpu=cortex-m7 -mfloat-abi=hard -mfpu=fpv5-d16 -x assembler-with-cpp -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 -c -o .pio/build/teensy41/FrameworkArduino/memcpy-armv7m.S.o /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/memcpy-armv7m.S",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/memcpy-armv7m.S",
+        "output": ".pio/build/teensy41/FrameworkArduino/memcpy-armv7m.S.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -mthumb -mcpu=cortex-m7 -mfloat-abi=hard -mfpu=fpv5-d16 -x assembler-with-cpp -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 -c -o .pio/build/teensy41/FrameworkArduino/memset.S.o /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/memset.S",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/memset.S",
+        "output": ".pio/build/teensy41/FrameworkArduino/memset.S.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/new.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/new.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/new.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/new.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/nonstd.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/nonstd.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/nonstd.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/nonstd.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/pwm.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/pwm.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/pwm.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/pwm.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/rtc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/rtc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/rtc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/rtc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent1.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent1.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent1.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent1.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent2.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent2.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent2.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent2.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent3.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent3.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent3.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent3.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent4.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent4.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent4.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent4.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent5.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent5.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent5.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent5.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent6.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent6.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent6.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent6.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent7.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent7.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent7.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent7.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEvent8.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent8.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEvent8.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEvent8.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEventUSB1.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEventUSB1.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEventUSB1.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEventUSB1.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/serialEventUSB2.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEventUSB2.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/serialEventUSB2.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/serialEventUSB2.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_alloc_valid.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_alloc_valid.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_alloc_valid.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_alloc_valid.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_calloc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_calloc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_calloc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_calloc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_free.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_free.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_free.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_free.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_hash.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_hash.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_hash.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_hash.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_malloc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_malloc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_malloc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_malloc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_malloc_stats.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_malloc_stats.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_malloc_stats.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_malloc_stats.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_pool.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_pool.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_pool.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_pool.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_realloc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_realloc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_realloc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_realloc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_realloc_i.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_realloc_i.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_realloc_i.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_realloc_i.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_realloc_move.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_realloc_move.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_realloc_move.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_realloc_move.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_szalloc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_szalloc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_szalloc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_szalloc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_util.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_util.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_util.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_util.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/sm_zalloc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_zalloc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/sm_zalloc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/sm_zalloc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/startup.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/startup.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/startup.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/startup.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/tempmon.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/tempmon.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/tempmon.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/tempmon.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/usb_audio.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_audio.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_audio.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_audio.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_desc.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_desc.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_desc.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_desc.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/usb_flightsim.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_flightsim.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_flightsim.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_flightsim.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/usb_inst.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_inst.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_inst.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_inst.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_joystick.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_joystick.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_joystick.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_joystick.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_keyboard.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_keyboard.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_keyboard.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_keyboard.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_midi.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_midi.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_midi.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_midi.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_mouse.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_mouse.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_mouse.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_mouse.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_mtp.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_mtp.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_mtp.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_mtp.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_rawhid.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_rawhid.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_rawhid.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_rawhid.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_seremu.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_seremu.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_seremu.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_seremu.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_serial.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_serial.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_serial.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_serial.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_serial2.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_serial2.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_serial2.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_serial2.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_serial3.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_serial3.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_serial3.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_serial3.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/FrameworkArduino/usb_touch.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_touch.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/usb_touch.c",
+        "output": ".pio/build/teensy41/FrameworkArduino/usb_touch.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/FrameworkArduino/yield.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/yield.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4/yield.cpp",
+        "output": ".pio/build/teensy41/FrameworkArduino/yield.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/libb4a/Adafruit Unified Sensor/Adafruit_Sensor.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit Unified Sensor\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit Unified Sensor/Adafruit_Sensor.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit Unified Sensor/Adafruit_Sensor.cpp",
+        "output": ".pio/build/teensy41/libb4a/Adafruit Unified Sensor/Adafruit_Sensor.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib256/Wire/Wire.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/Wire.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/Wire.cpp",
+        "output": ".pio/build/teensy41/lib256/Wire/Wire.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib256/Wire/WireIMXRT.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/WireIMXRT.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/WireIMXRT.cpp",
+        "output": ".pio/build/teensy41/lib256/Wire/WireIMXRT.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib256/Wire/WireKinetis.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/WireKinetis.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/WireKinetis.cpp",
+        "output": ".pio/build/teensy41/lib256/Wire/WireKinetis.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-gcc -o .pio/build/teensy41/lib256/Wire/utility/twi.c.o -c -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility/twi.c",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility/twi.c",
+        "output": ".pio/build/teensy41/lib256/Wire/utility/twi.c.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libde3/SPI/SPI.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI/SPI.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI/SPI.cpp",
+        "output": ".pio/build/teensy41/libde3/SPI/SPI.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit BusIO\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_BusIO_Register.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_BusIO_Register.cpp",
+        "output": ".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_GenericDevice.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit BusIO\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_GenericDevice.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_GenericDevice.cpp",
+        "output": ".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_GenericDevice.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_I2CDevice.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit BusIO\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_I2CDevice.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_I2CDevice.cpp",
+        "output": ".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_I2CDevice.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_SPIDevice.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit BusIO\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_SPIDevice.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit BusIO/Adafruit_SPIDevice.cpp",
+        "output": ".pio/build/teensy41/lib8ff/Adafruit BusIO/Adafruit_SPIDevice.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/lib9fd/Adafruit ADXL345/Adafruit_ADXL345_U.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit ADXL345\" \"-I.pio/libdeps/teensy41/Adafruit Unified Sensor\" \"-I.pio/libdeps/teensy41/Adafruit BusIO\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit ADXL345/Adafruit_ADXL345_U.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit ADXL345/Adafruit_ADXL345_U.cpp",
+        "output": ".pio/build/teensy41/lib9fd/Adafruit ADXL345/Adafruit_ADXL345_U.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o \".pio/build/teensy41/lib29c/Adafruit HMC5883 Unified/Adafruit_HMC5883_U.cpp.o\" -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH \"-I.pio/libdeps/teensy41/Adafruit HMC5883 Unified\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility \"-I.pio/libdeps/teensy41/Adafruit Unified Sensor\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 \".pio/libdeps/teensy41/Adafruit HMC5883 Unified/Adafruit_HMC5883_U.cpp\"",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/Adafruit HMC5883 Unified/Adafruit_HMC5883_U.cpp",
+        "output": ".pio/build/teensy41/lib29c/Adafruit HMC5883 Unified/Adafruit_HMC5883_U.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib170/MS5611/MS5611.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/MS5611 -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/MS5611/MS5611.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/MS5611/MS5611.cpp",
+        "output": ".pio/build/teensy41/lib170/MS5611/MS5611.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/Hal.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/Hal.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/Hal.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/Hal.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/Module.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/Module.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/Module.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/Module.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/hal/Arduino/ArduinoHal.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/hal/Arduino/ArduinoHal.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/hal/Arduino/ArduinoHal.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/hal/Arduino/ArduinoHal.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/hal/RPiPico/PicoHal.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/hal/RPiPico/PicoHal.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/hal/RPiPico/PicoHal.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/hal/RPiPico/PicoHal.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/CC1101/CC1101.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/CC1101/CC1101.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/CC1101/CC1101.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/CC1101/CC1101.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LLCC68/LLCC68.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LLCC68/LLCC68.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LLCC68/LLCC68.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LLCC68/LLCC68.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR1110.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR1110.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR1110.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR1110.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR1120.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR1120.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR1120.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR1120.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR1121.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR1121.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR1121.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR1121.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_commands.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_commands.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_commands.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_commands.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_crypto.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_crypto.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_crypto.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_crypto.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_gnss.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_gnss.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_gnss.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_gnss.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_wifi.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_wifi.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR11x0_wifi.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR11x0_wifi.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR_common.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR_common.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR11x0/LR_common.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR11x0/LR_common.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_chip_control.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_chip_control.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_chip_control.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_chip_control.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_flrc.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_flrc.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_flrc.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_flrc.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_gfsk.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_gfsk.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_gfsk.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_gfsk.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_lora.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_lora.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_lora.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_lora.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_misc.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_misc.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_misc.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_misc.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_ook.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_ook.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_ook.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_ook.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_oqpsk.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_oqpsk.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_oqpsk.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_oqpsk.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_radio.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_radio.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_radio.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_radio.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_ranging.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_ranging.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_cmds_ranging.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_cmds_ranging.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_config.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_config.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/LR2021/LR2021_config.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/LR2021/LR2021_config.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/RF69/RF69.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/RF69/RF69.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/RF69/RF69.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/RF69/RF69.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX123x/SX1231.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX123x/SX1231.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX123x/SX1231.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX123x/SX1231.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX123x/SX1233.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX123x/SX1233.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX123x/SX1233.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX123x/SX1233.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/STM32WLx.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/STM32WLx.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/STM32WLx.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/STM32WLx.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/STM32WLx_Module.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/STM32WLx_Module.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/STM32WLx_Module.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/STM32WLx_Module.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX1261.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX1261.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX1261.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX1261.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX1262.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX1262.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX1262.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX1262.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX1268.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX1268.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX1268.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX1268.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x_LR_FHSS.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x_LR_FHSS.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x_LR_FHSS.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x_LR_FHSS.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x_commands.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x_commands.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x_commands.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x_commands.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x_config.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x_config.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX126x/SX126x_config.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX126x/SX126x_config.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1272.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1272.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1272.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1272.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1273.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1273.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1273.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1273.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1276.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1276.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1276.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1276.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1277.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1277.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1277.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1277.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1278.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1278.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1278.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1278.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1279.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1279.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX1279.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX1279.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX127x.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX127x.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX127x/SX127x.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX127x/SX127x.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX1280.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX1280.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX1280.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX1280.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX1281.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX1281.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX1281.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX1281.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX1282.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX1282.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX1282.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX1282.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX128x.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX128x.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/SX128x/SX128x.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/SX128x/SX128x.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si4430.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si4430.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si4430.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si4430.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si4431.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si4431.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si4431.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si4431.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si4432.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si4432.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si4432.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si4432.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si443x.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si443x.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/Si443x/Si443x.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/Si443x/Si443x.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/modules/nRF24/nRF24.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/modules/nRF24/nRF24.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/modules/nRF24/nRF24.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/modules/nRF24/nRF24.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/ADSB/ADSB.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/ADSB/ADSB.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/ADSB/ADSB.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/ADSB/ADSB.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/AFSK/AFSK.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/AFSK/AFSK.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/AFSK/AFSK.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/AFSK/AFSK.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/APRS/APRS.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/APRS/APRS.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/APRS/APRS.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/APRS/APRS.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/AX25/AX25.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/AX25/AX25.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/AX25/AX25.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/AX25/AX25.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/BellModem/BellModem.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/BellModem/BellModem.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/BellModem/BellModem.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/BellModem/BellModem.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/ExternalRadio/ExternalRadio.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/ExternalRadio/ExternalRadio.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/ExternalRadio/ExternalRadio.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/ExternalRadio/ExternalRadio.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/FSK4/FSK4.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/FSK4/FSK4.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/FSK4/FSK4.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/FSK4/FSK4.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/Hellschreiber/Hellschreiber.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/Hellschreiber/Hellschreiber.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/Hellschreiber/Hellschreiber.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/Hellschreiber/Hellschreiber.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/LoRaWAN/LoRaWAN.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/LoRaWAN/LoRaWAN.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/LoRaWAN/LoRaWAN.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/LoRaWAN/LoRaWAN.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/LoRaWAN/LoRaWANBands.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/LoRaWAN/LoRaWANBands.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/LoRaWAN/LoRaWANBands.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/LoRaWAN/LoRaWANBands.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/Morse/Morse.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/Morse/Morse.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/Morse/Morse.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/Morse/Morse.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/Pager/Pager.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/Pager/Pager.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/Pager/Pager.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/Pager/Pager.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/PhysicalLayer/PhysicalLayer.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/PhysicalLayer/PhysicalLayer.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/PhysicalLayer/PhysicalLayer.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/PhysicalLayer/PhysicalLayer.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/Print/ITA2String.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/Print/ITA2String.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/Print/ITA2String.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/Print/ITA2String.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/Print/Print.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/Print/Print.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/Print/Print.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/Print/Print.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/RTTY/RTTY.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/RTTY/RTTY.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/RTTY/RTTY.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/RTTY/RTTY.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/protocols/SSTV/SSTV.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/protocols/SSTV/SSTV.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/protocols/SSTV/SSTV.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/protocols/SSTV/SSTV.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/utils/CRC.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/utils/CRC.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/utils/CRC.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/utils/CRC.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/utils/Cryptography.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/utils/Cryptography.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/utils/Cryptography.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/utils/Cryptography.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/utils/FEC.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/utils/FEC.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/utils/FEC.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/utils/FEC.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb29/RadioLib/utils/Utils.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/RadioLib/src -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/RadioLib/src/utils/Utils.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/RadioLib/src/utils/Utils.cpp",
+        "output": ".pio/build/teensy41/libb29/RadioLib/utils/Utils.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib988/PWMServo/PWMServo.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I.pio/libdeps/teensy41/PWMServo -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 .pio/libdeps/teensy41/PWMServo/PWMServo.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": ".pio/libdeps/teensy41/PWMServo/PWMServo.cpp",
+        "output": ".pio/build/teensy41/lib988/PWMServo/PWMServo.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libb2a/i2c_t3/i2c_t3.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/i2c_t3 -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 /home/manfred/.platformio/packages/framework-arduinoteensy/libraries/i2c_t3/i2c_t3.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/i2c_t3/i2c_t3.cpp",
+        "output": ".pio/build/teensy41/libb2a/i2c_t3/i2c_t3.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/libf38/I2Cdev/I2Cdev.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -Ilib/I2Cdev -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/i2c_t3 -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 lib/I2Cdev/I2Cdev.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "lib/I2Cdev/I2Cdev.cpp",
+        "output": ".pio/build/teensy41/libf38/I2Cdev/I2Cdev.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib2f7/ITG3200/ITG3200.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -Ilib/ITG3200 -Ilib/I2Cdev -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/i2c_t3 -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 lib/ITG3200/ITG3200.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "lib/ITG3200/ITG3200.cpp",
+        "output": ".pio/build/teensy41/lib2f7/ITG3200/ITG3200.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/lib5dd/MadgwickAHRS/MadgwickAHRS.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -Ilib/MadgwickAHRS -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 lib/MadgwickAHRS/MadgwickAHRS.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "lib/MadgwickAHRS/MadgwickAHRS.cpp",
+        "output": ".pio/build/teensy41/lib5dd/MadgwickAHRS/MadgwickAHRS.cpp.o"
+    },
+    {
+        "command": "/home/manfred/.platformio/packages/toolchain-gccarmnoneeabi-teensy/bin/arm-none-eabi-g++ -o .pio/build/teensy41/src/main.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_SERIAL -DARDUINO=10805 -DTEENSYDUINO=159 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -Iinclude -Isrc -Ilib/MadgwickAHRS -Ilib/ITG3200 -Ilib/I2Cdev -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/i2c_t3 -I.pio/libdeps/teensy41/PWMServo -I.pio/libdeps/teensy41/RadioLib/src -I.pio/libdeps/teensy41/MS5611 \"-I.pio/libdeps/teensy41/Adafruit HMC5883 Unified\" \"-I.pio/libdeps/teensy41/Adafruit ADXL345\" \"-I.pio/libdeps/teensy41/Adafruit BusIO\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/SPI -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire -I/home/manfred/.platformio/packages/framework-arduinoteensy/libraries/Wire/utility \"-I.pio/libdeps/teensy41/Adafruit Unified Sensor\" -I/home/manfred/.platformio/packages/framework-arduinoteensy/cores/teensy4 src/main.cpp",
+        "directory": "/home/manfred/Projects/Abrk_PID",
+        "file": "src/main.cpp",
+        "output": ".pio/build/teensy41/src/main.cpp.o"
+    }
+]
